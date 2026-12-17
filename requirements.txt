@@ -1,0 +1,9 @@
+# Requirements for curve_fitting_gui.py (Numerical Analysis Lab Project)
+# Install with:  pip install -r requirements.txt
+#
+# tkinter is NOT listed: it is included with Python on Windows.
+# If the program reports "No module named tkinter", reinstall Python
+# from python.org and tick the "tcl/tk and IDLE" option.
+
+numpy>=1.21        # all the arithmetic: summations, matrices, A⁻¹B
+matplotlib>=3.5    # plots the data points and the fitted curve
